@@ -1,14 +1,14 @@
 # Requirements Specification
 ## Functional Requirements (FR)
 *  FR01: The system shall allow users to create an account and log in
-          User must register before placing orders.
+          >  User must register before placing orders.
 *  FR02: The system shall display a list of restaurants
-          List of restaurants will be displayed in order starting from the best rated.
+          > List of restaurants will be displayed in order starting from the best rated.
 *  FRO3: The system shall allow users to view menus
 *  FR04: The system shall allow users to add items to cart
 *  FRO5: The system shall allow users to place orders
 *  FR06: The system shall allow users to track order status
-          Order status shall connect to third-party delivery service APIs to provide live updates on the delivery progress.
+          > Order status shall connect to third-party delivery service APIs to provide live updates on the delivery progress.
 *  FR07: The system shall allow admin to manage restaurant listings
 
 ## Non-Functional Requirements (NFR)
